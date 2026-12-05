@@ -1,0 +1,4 @@
+interface:
+  display_name: "法律专业积累工作台"
+  short_description: "搭建可检索、可积累、可追溯的法律专业工作台，默认内部使用并保护隐私"
+  default_prompt: "使用 $industry-workbench 搭建法律专业积累工作台，先明确资料与法域，默认内部使用并执行隐私核查。"

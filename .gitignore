@@ -1,0 +1,18 @@
+# Ignore rules are a convenience; the release whitelist remains authoritative.
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+private/
+internal/
+backups/
+reports/
+*.log
+*.zip
+*.bak
+*.sqlite*
+*.db

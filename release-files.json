@@ -1,0 +1,23 @@
+{
+  "version": "1.2.0",
+  "files": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "examples/fictional-data.json",
+    "examples/walkthrough.md",
+    "references/data-schema.md",
+    "references/dual-version.md",
+    "references/engineering.md",
+    "references/features.md",
+    "references/legal-research.md",
+    "references/wps-adapter.md",
+    "release-files.json",
+    "scripts/check_package.py",
+    "scripts/validate_example.py",
+    "tests/test_quality.py"
+  ],
+  "note": "Exact file allowlist; never add actual user data, logs, credentials or private review artifacts."
+}
